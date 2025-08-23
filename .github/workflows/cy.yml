@@ -28,7 +28,7 @@ jobs:
         run: yarn install
 
       - name: Install pnpm
-        run: yarn install pnpm
+        run: yarn add pnpm
 
       - name: Linting
         run: yarn lint
