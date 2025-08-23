@@ -8,7 +8,11 @@
     "start": "next start",
     "typecheck": "tsc --project tsconfig.json --noEmit",
     "lint": "pnpm eslint src",
-    "prepare": "husky"
+    "prepare": "husky",
+    "test": "jest --passWithNoTests",
+    "test:watch": "pnpm test --watch",
+    "test:coverage": "pnpm test --coverage --detectOpenHandles",
+    "test:coverage:text": "pnpm test --coverageReporters='text-summary'"
   },
   "husky": {
     "hooks": {
@@ -27,6 +31,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.33.0",
+    "@swc/jest": "^0.2.39",
+    "@types/jest": "^30.0.0",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
@@ -40,6 +46,8 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "globals": "^16.3.0",
     "husky": "^9.1.7",
+    "jest": "^30.0.5",
+    "jest-environment-jsdom": "^30.0.5",
     "lint-staged": "^16.1.5",
     "postcss": "^8",
     "prettier": "^3.6.2",
